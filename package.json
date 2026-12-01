@@ -1,0 +1,18 @@
+{
+  "name": "how-to-scrape-aliexpress-product-details-in-nodejs",
+  "version": "1.0.0",
+  "description": "Node.js example: get AliExpress product details (every variant with price and stock, shipping by country) with the AliExpress Product Details Scraper on Apify",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "search-then-details": "node --env-file=.env src/search-then-details.js"
+  },
+  "dependencies": {
+    "apify-client": "^2.26.1"
+  },
+  "license": "MIT"
+}
