@@ -144,6 +144,8 @@ npm run search-then-details
 
 - [AliExpress Product Details Scraper](https://apify.com/scrapelark/aliexpress-product-details) on Apify
 - [AliExpress Search Scraper](https://apify.com/scrapelark/aliexpress-search-scraper) on Apify
+- [AliExpress search results in Python](https://github.com/scrapelark/aliexpress-search-scraper-python): search,
+  best sellers and a daily rank tracker, saved to CSV
 - [Apify JavaScript client docs](https://docs.apify.com/api/client/js/docs)
 
 Questions or a missing field? Open an issue here or on the actor's Issues tab.
