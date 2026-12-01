@@ -13,6 +13,11 @@
     "max": 28.95
   },
   "discountPercent": 39,
+  "newShopperDeal": true,
+  "priceWithoutNewShopperDeal": {
+    "min": 28.89,
+    "max": 28.95
+  },
   "rating": 4.4,
   "reviewCount": 41,
   "sold": "160 sold",
@@ -297,7 +302,9 @@
       "originalPrice": 28.93,
       "stock": 9995,
       "maxBuyCount": 1,
-      "available": true
+      "available": true,
+      "newShopperDeal": true,
+      "priceWithoutNewShopperDeal": 28.93
     },
     {
       "skuId": "12000058639606201",
@@ -309,7 +316,9 @@
       "originalPrice": 28.95,
       "stock": 9996,
       "maxBuyCount": 1,
-      "available": true
+      "available": true,
+      "newShopperDeal": true,
+      "priceWithoutNewShopperDeal": 28.95
     },
     {
       "skuId": "12000058639606198",
@@ -321,7 +330,9 @@
       "originalPrice": 28.95,
       "stock": 9983,
       "maxBuyCount": 1,
-      "available": true
+      "available": true,
+      "newShopperDeal": true,
+      "priceWithoutNewShopperDeal": 28.95
     },
     {
       "skuId": "12000058639606199",
@@ -333,7 +344,9 @@
       "originalPrice": 28.89,
       "stock": 9992,
       "maxBuyCount": 1,
-      "available": true
+      "available": true,
+      "newShopperDeal": true,
+      "priceWithoutNewShopperDeal": 28.89
     }
   ],
   "shipping": [
@@ -346,7 +359,7 @@
       "shipTo": "US",
       "deliveryDaysMin": 9,
       "deliveryDaysMax": 15,
-      "estimatedDelivery": "Dec. 09 – Dec. 15",
+      "estimatedDelivery": "Dec. 10 – Dec. 16",
       "tracking": true
     }
   ],
@@ -365,6 +378,6 @@
     "topRatedSeller": false
   },
   "shipTo": "US",
-  "scrapedAt": "2026-11-30T19:49:54.313Z",
-  "checkedAt": "2026-11-30T19:49:54.313Z"
+  "scrapedAt": "2026-12-01T08:02:29.950Z",
+  "checkedAt": "2026-12-01T08:02:29.950Z"
 }

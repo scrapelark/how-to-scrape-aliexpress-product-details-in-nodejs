@@ -10,6 +10,8 @@ No browser automation, no HTML parsing and no AliExpress login.
 ## What you get for each product
 
 - **Every variant (SKU):** color, size or "ships from" option, each with its own price, original price and stock
+- **New-shopper deals marked:** many AliExpress prices are first-order deals ("New shoppers save $20.97");
+  `newShopperDeal` says so and `priceWithoutNewShopperDeal` gives what a repeat buyer likely pays
 - **Shipping for your country:** every option the page lists, with carrier, fee, delivery days and ship-from country
 - **Prices in your currency:** 39 ship-to countries and 28 currencies
 - **Product data:** title, price range, rating, reviews, orders, specs, photos, video
@@ -74,6 +76,8 @@ One product, shortened. The full row is in [`sample-output.json`](./sample-outpu
   "title": "2027 Luxury Smart Watches Fitness Bluetooth Call Waterproof Sports Smart Band ...",
   "price": { "min": 17.7, "max": 17.76 },
   "originalPrice": { "min": 28.89, "max": 28.95 },
+  "newShopperDeal": true,
+  "priceWithoutNewShopperDeal": { "min": 28.89, "max": 28.95 },
   "currency": "USD",
   "shipTo": "US",
   "rating": 4.4,
@@ -86,7 +90,9 @@ One product, shortened. The full row is in [`sample-output.json`](./sample-outpu
       "price": 17.74,
       "originalPrice": 28.93,
       "stock": 9995,
-      "available": true
+      "available": true,
+      "newShopperDeal": true,
+      "priceWithoutNewShopperDeal": 28.93
     }
   ],
   "shipping": [
