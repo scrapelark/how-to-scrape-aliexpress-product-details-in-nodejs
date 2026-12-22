@@ -5,23 +5,25 @@
   "title": "2027 Luxury Smart Watches Fitness Bluetooth Call Waterproof Sports Smart Band Wrist Smartwatch for Man Woman Android IOS Phones",
   "currency": "USD",
   "price": {
-    "min": 17.7,
-    "max": 17.76
+    "min": 25.69,
+    "max": 25.69
   },
   "originalPrice": {
-    "min": 28.89,
-    "max": 28.95
+    "min": 28.68,
+    "max": 28.69
   },
-  "discountPercent": 39,
-  "newShopperDeal": true,
+  "discountPercent": 10,
+  "newShopperDeal": false,
   "priceWithoutNewShopperDeal": {
-    "min": 28.89,
-    "max": 28.95
+    "min": 25.69,
+    "max": 25.69
   },
+  "coupons": [],
   "rating": 4.4,
-  "reviewCount": 41,
-  "sold": "160 sold",
-  "totalStock": 39966,
+  "reviewCount": 34,
+  "sold": "139 sold",
+  "wishlistCount": 2673,
+  "totalStock": 800,
   "images": [
     "https://ae-pic-a1.aliexpress-media.com/kf/S57feabc746644200a4b2f1db7aee1e77N.jpg",
     "https://ae-pic-a1.aliexpress-media.com/kf/S8e4983fa7266452885d0b194d8e4a6b8w.jpg",
@@ -298,13 +300,13 @@
         "Color": "Wine Red",
         "Size": "With Original Box"
       },
-      "price": 17.74,
-      "originalPrice": 28.93,
-      "stock": 9995,
+      "price": 25.69,
+      "originalPrice": 28.68,
+      "stock": 200,
       "maxBuyCount": 1,
       "available": true,
-      "newShopperDeal": true,
-      "priceWithoutNewShopperDeal": 28.93
+      "newShopperDeal": false,
+      "priceWithoutNewShopperDeal": 25.69
     },
     {
       "skuId": "12000058639606201",
@@ -312,13 +314,13 @@
         "Color": "Pink",
         "Size": "With Original Box"
       },
-      "price": 17.76,
-      "originalPrice": 28.95,
-      "stock": 9996,
+      "price": 25.69,
+      "originalPrice": 28.68,
+      "stock": 200,
       "maxBuyCount": 1,
       "available": true,
-      "newShopperDeal": true,
-      "priceWithoutNewShopperDeal": 28.95
+      "newShopperDeal": false,
+      "priceWithoutNewShopperDeal": 25.69
     },
     {
       "skuId": "12000058639606198",
@@ -326,13 +328,13 @@
         "Color": "Black",
         "Size": "With Original Box"
       },
-      "price": 17.76,
-      "originalPrice": 28.95,
-      "stock": 9983,
+      "price": 25.69,
+      "originalPrice": 28.68,
+      "stock": 200,
       "maxBuyCount": 1,
       "available": true,
-      "newShopperDeal": true,
-      "priceWithoutNewShopperDeal": 28.95
+      "newShopperDeal": false,
+      "priceWithoutNewShopperDeal": 25.69
     },
     {
       "skuId": "12000058639606199",
@@ -340,13 +342,13 @@
         "Color": "Silver",
         "Size": "With Original Box"
       },
-      "price": 17.7,
-      "originalPrice": 28.89,
-      "stock": 9992,
+      "price": 25.69,
+      "originalPrice": 28.69,
+      "stock": 200,
       "maxBuyCount": 1,
       "available": true,
-      "newShopperDeal": true,
-      "priceWithoutNewShopperDeal": 28.89
+      "newShopperDeal": false,
+      "priceWithoutNewShopperDeal": 25.69
     }
   ],
   "shipping": [
@@ -358,8 +360,8 @@
       "shipFrom": "CN",
       "shipTo": "US",
       "deliveryDaysMin": 9,
-      "deliveryDaysMax": 15,
-      "estimatedDelivery": "Dec. 10 – Dec. 16",
+      "deliveryDaysMax": 18,
+      "estimatedDelivery": "Dec. 31 – Jan. 09",
       "tracking": true
     }
   ],
@@ -371,13 +373,13 @@
     "url": "https://www.aliexpress.com/store/912345045",
     "sellerId": "252747870",
     "rating": 4.9,
-    "positiveRate": "94.6%",
+    "positiveRate": "94.8%",
     "soldLast180Days": "5,000+",
     "country": "China",
     "openedAt": "2021-08-11 05:46:41",
     "topRatedSeller": false
   },
   "shipTo": "US",
-  "scrapedAt": "2026-12-01T08:02:29.950Z",
-  "checkedAt": "2026-12-01T08:02:29.950Z"
+  "scrapedAt": "2026-12-22T12:53:34.978Z",
+  "checkedAt": "2026-12-22T12:53:34.978Z"
 }

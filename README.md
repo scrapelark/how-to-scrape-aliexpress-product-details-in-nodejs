@@ -11,7 +11,8 @@ No browser automation, no HTML parsing and no AliExpress login.
 
 - **Every variant (SKU):** color, size or "ships from" option, each with its own price, original price and stock
 - **New-shopper deals marked:** many AliExpress prices are first-order deals ("New shoppers save $20.97");
-  `newShopperDeal` says so and `priceWithoutNewShopperDeal` gives what a repeat buyer likely pays
+  `newShopperDeal` says so, and `priceWithoutNewShopperDeal` gives the price another visitor was shown without the deal
+  (empty when none was found)
 - **Shipping for your country:** every option the page lists, with carrier, fee, delivery days and ship-from country
 - **Prices in your currency:** 39 ship-to countries and 28 currencies
 - **Product data:** title, price range, rating, reviews, orders, specs, photos, video
@@ -74,25 +75,25 @@ One product, shortened. The full row is in [`sample-output.json`](./sample-outpu
   "productId": "1005005433621337",
   "status": "ok",
   "title": "2027 Luxury Smart Watches Fitness Bluetooth Call Waterproof Sports Smart Band ...",
-  "price": { "min": 17.7, "max": 17.76 },
-  "originalPrice": { "min": 28.89, "max": 28.95 },
-  "newShopperDeal": true,
-  "priceWithoutNewShopperDeal": { "min": 28.89, "max": 28.95 },
+  "price": { "min": 25.69, "max": 25.69 },
+  "originalPrice": { "min": 28.68, "max": 28.69 },
+  "newShopperDeal": false,
+  "priceWithoutNewShopperDeal": { "min": 25.69, "max": 25.69 },
   "currency": "USD",
   "shipTo": "US",
   "rating": 4.4,
-  "reviewCount": 41,
-  "totalStock": 39966,
+  "reviewCount": 34,
+  "totalStock": 800,
   "skus": [
     {
       "skuId": "12000058639606200",
       "attributes": { "Color": "Wine Red", "Size": "With Original Box" },
-      "price": 17.74,
-      "originalPrice": 28.93,
-      "stock": 9995,
+      "price": 25.69,
+      "originalPrice": 28.68,
+      "stock": 200,
       "available": true,
-      "newShopperDeal": true,
-      "priceWithoutNewShopperDeal": 28.93
+      "newShopperDeal": false,
+      "priceWithoutNewShopperDeal": 25.69
     }
   ],
   "shipping": [
@@ -103,14 +104,14 @@ One product, shortened. The full row is in [`sample-output.json`](./sample-outpu
       "shipFrom": "CN",
       "shipTo": "US",
       "deliveryDaysMin": 9,
-      "deliveryDaysMax": 15,
+      "deliveryDaysMax": 18,
       "tracking": true
     }
   ],
   "store": {
     "name": "CRTORRS Smart Wear Official Store",
     "rating": 4.9,
-    "positiveRate": "94.6%",
+    "positiveRate": "94.8%",
     "country": "China"
   }
 }
@@ -128,7 +129,7 @@ npm run search-then-details
 
 ## What it costs
 
-- **Product details:** $7 per 1,000 products. You pay only for products that come back with data; dead links,
+- **Product details:** $3 per 1,000 products. You pay only for products that come back with data; dead links,
   products not sold to your country and pages that could not be read are free.
 - **Search:** $2 per 1,000 products. You pay only for products with a price.
 - `npm start` (2 products) costs about $0.015. Apify's free plan includes $5 of usage every month.

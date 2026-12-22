@@ -30,9 +30,10 @@ for (const product of items) {
     console.log(`\n${product.title}`);
     console.log(`  Price: ${product.price.min} to ${product.price.max} ${product.currency}`);
     if (product.newShopperDeal) {
-        // A first-order deal for new shoppers: repeat orders likely cost the price without it.
-        const full = product.priceWithoutNewShopperDeal;
-        console.log(`  Without the new-shopper deal: ${full.min} to ${full.max} ${product.currency}`);
+        // A first-order deal for new shoppers. The price another visitor was shown without it; null when none was found.
+        const normal = product.priceWithoutNewShopperDeal;
+        const text = normal.min === null ? 'not found' : `${normal.min} to ${normal.max} ${product.currency}`;
+        console.log(`  Without the new-shopper deal: ${text}`);
     }
     console.log(`  Variants: ${product.skus.length}, total stock: ${product.totalStock}`);
     for (const sku of product.skus.slice(0, 3)) {
